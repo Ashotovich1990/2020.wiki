@@ -1,2 +1,2 @@
 Welcome to the 2020 wiki!
-* Schema
+* [Schema](https://github.com/Ashotovich1990/2020/wiki/Schema)
