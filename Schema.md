@@ -21,7 +21,7 @@
 | column name      	| data type 	| details               	|
 |------------------	|-----------	|-----------------------	|
 | `id`             	| integer   	| not null, primary key 	|
-| `figure_handle` 	| string        | not null              	|
+| `figure_handle_id` 	| integer       | not null              	|
 | `tweets`      	| string        | not null              	|
 
 
@@ -30,7 +30,7 @@
 | column name      	| data type 	| details               	|
 |------------------	|-----------	|-----------------------	|
 | `id`             	| integer   	| not null, primary key 	|
-| `figure_handle` 	| string        | not null              	|
+| `figure_handle_id` 	| string        | not null              	|
 | `combined_tweets`     | string        | not null              	|
 | `sentiment_score`     | integer       | not null              	|
 
